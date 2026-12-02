@@ -7,5 +7,15 @@ public class DesarrolladorJunior extends Empleado {
     public DesarrolladorJunior(String idEmpleado, String nombre, double tarifaHora, boolean disponible,
             String tutorAsignado) {
         super(idEmpleado, nombre, tarifaHora, disponible);
+        this.tutorAsignado = tutorAsignado;
+    }
+
+    @Override
+    public boolean puedeAsignarseAProyecto(int proyectosActuales) {
+        return false;
+    }
+
+    @Override
+    public void mostrarFicha() {
     }
 }

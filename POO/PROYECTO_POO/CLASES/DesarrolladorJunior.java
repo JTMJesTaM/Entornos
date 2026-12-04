@@ -12,10 +12,18 @@ public class DesarrolladorJunior extends Empleado {
 
     @Override
     public boolean puedeAsignarseAProyecto(int proyectosActuales) {
-        return false;
+        return proyectosActuales >= 1 ? false : true;
+    }
+
+    @Override
+    public String toString() {
+        return "DesarrolladorJunior [idEmpleado=" + idEmpleado + ", tutorAsignado=" + tutorAsignado + ", nombre="
+                + nombre + ", proyectoAsignado=" + proyectoAsignado + ", tarifaHora=" + tarifaHora + ", disponible="
+                + disponible + "]";
     }
 
     @Override
     public void mostrarFicha() {
+        System.out.println(this.toString());
     }
 }
